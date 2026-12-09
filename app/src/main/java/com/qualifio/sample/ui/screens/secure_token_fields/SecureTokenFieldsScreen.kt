@@ -125,7 +125,7 @@ fun SecureTokenFieldsScreen(
 
                 focusManager.clearFocus()
 
-                viewModel.addSecureTokenField(keyInput, valueInput)
+                viewModel.addSecureTokenField(key, valueInput)
 
                 keyInput = ""
                 valueInput = ""

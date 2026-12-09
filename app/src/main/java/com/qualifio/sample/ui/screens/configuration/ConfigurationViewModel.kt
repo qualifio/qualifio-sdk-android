@@ -1,6 +1,5 @@
 package com.qualifio.sample.ui.screens.configuration
 
-import androidx.core.net.toUri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.qualifio.sample.storage.SampleDataStore
