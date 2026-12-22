@@ -2,7 +2,7 @@
 
 ## 1.0.0-beta.2
 
-### Changes
+### Changed
 
 - The inline campaign now takes its height from the size reported by the campaign, instead of measuring the page content.
 - The inline campaign now resizes while subsequent pages are still loading.
