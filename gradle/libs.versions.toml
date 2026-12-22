@@ -1,6 +1,6 @@
 [versions]
 maven-artifactGroup = "com.qualifio"
-maven-artifactVersion = "1.0.0-beta.1"
+maven-artifactVersion = "1.0.0-beta.2"
 agp = "8.13.2"
 androidx-browser = "1.9.0"
 androidx-webkit = "1.15.0"
